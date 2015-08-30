@@ -1,6 +1,6 @@
 {
   "name": "angular-performance",
-  "version": "0.0.4",
+  "version": "0.1.0",
   "description": "Chrome plugin for angular performance monitoring",
   "dependencies": {
     "bootstrap": "^3.3.4",
@@ -24,7 +24,7 @@
     "copyJs": "npm run copyBootstrap & npm run copyMetisMenu",
     "compileVendorCSS": "rework-npm extension/css/dependencies.css | cleancss -o extension/css/vendors.css",
     "compilePanelJs": "browserify panelApp/main.js -o extension/src/panel/panel.js",
-    "build": "npm run copyFonts & npm run copyJs & npm run compileVendorCSS & npm run compilePanelJs",
+    "build": "node init && npm run copyFonts & npm run copyJs & npm run compileVendorCSS & npm run compilePanelJs",
     "watch": "watchify panelApp/main.js -o extension/src/panel/panel.js --debug --verbose"
   },
   "repository": {
